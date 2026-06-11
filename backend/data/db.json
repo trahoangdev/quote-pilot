@@ -1,0 +1,88 @@
+{
+  "services": [
+    {
+      "id": "ui_ux_design",
+      "name": "UI/UX Design",
+      "hourlyRate": 75,
+      "description": "Figma prototyping, wireframes, user experience research, and responsive interface design."
+    },
+    {
+      "id": "frontend_dev",
+      "name": "Frontend Development",
+      "hourlyRate": 80,
+      "description": "Responsive web interfaces built with React, Next.js, or Vue, matching design prototypes."
+    },
+    {
+      "id": "backend_dev",
+      "name": "Backend API Development",
+      "hourlyRate": 90,
+      "description": "Server-side logic, API design, security implementation, and core business workflow."
+    },
+    {
+      "id": "db_setup",
+      "name": "Database Design & Setup",
+      "hourlyRate": 100,
+      "description": "Relational or NoSQL database schema design, indexing, optimization, and migration scripts."
+    },
+    {
+      "id": "third_party_integration",
+      "name": "Third-Party Integration",
+      "hourlyRate": 120,
+      "description": "Integration with external services like Stripe (payments), Auth0 (auth), Twilio, or AWS."
+    },
+    {
+      "id": "devops_deployment",
+      "name": "DevOps & Cloud Deployment",
+      "hourlyRate": 110,
+      "description": "CI/CD pipelines, Docker containerization, and deployment to Alibaba Cloud or AWS."
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq_demo_1",
+      "clientName": "John Doe",
+      "clientEmail": "john.doe@example.com",
+      "rawQuery": "Hi, I need a simple Landing Page for my SaaS product. It needs to have a hero section, pricing table, contact form, and be mobile friendly. My budget is around $1,500. Can we get this done in 2 weeks?",
+      "status": "pending_analysis",
+      "extractedRequirements": null,
+      "quote": null,
+      "auditLog": [
+        {
+          "timestamp": "2026-06-12T01:00:00.000Z",
+          "event": "Inquiry received via website form."
+        }
+      ]
+    },
+    {
+      "id": "inq_demo_2",
+      "clientName": "Sarah Jenkins",
+      "clientEmail": "sarah.j@techstart.io",
+      "rawQuery": "Hello! We are looking to build a custom E-commerce web app. It needs a product catalog, shopping cart, user authentication, and Stripe payment integration. We also need a database to store order history. Our budget is $5,000. Looking forward to your proposal.",
+      "status": "pending_analysis",
+      "extractedRequirements": null,
+      "quote": null,
+      "auditLog": [
+        {
+          "timestamp": "2026-06-12T01:05:00.000Z",
+          "event": "Inquiry received via email."
+        }
+      ]
+    },
+    {
+      "id": "inq_demo_3",
+      "clientName": "David Miller",
+      "clientEmail": "david@millerholding.com",
+      "rawQuery": "Hey, we want to migrate our existing database to Alibaba Cloud and set up a CI/CD pipeline. Budget is flexible but we need it done fast.",
+      "status": "pending_analysis",
+      "extractedRequirements": null,
+      "quote": null,
+      "auditLog": [
+        {
+          "timestamp": "2026-06-12T01:10:00.000Z",
+          "event": "Inquiry received via Contact Us page."
+        }
+      ]
+    }
+  ],
+  "crmDeals": []
+}
